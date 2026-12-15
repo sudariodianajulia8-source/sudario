@@ -32,12 +32,12 @@ jobs:
 
       - name: Install HTML and CSS validators
         run: |
-          npm install -g html-validator-cli stylelint stylelint-config-standard
+          npm install --no-save html-validator-cli stylelint stylelint-config-standard
 
       - name: Check HTML files
         run: |
-          html-validator --file=./index.html --verbose
+          npx html-validator --file=./index.html --verbose
 
       - name: Check CSS files
         run: |
-          stylelint "./*.css" --config .stylelintrc.json
+          npx stylelint "./*.css" --config .stylelintrc.json
