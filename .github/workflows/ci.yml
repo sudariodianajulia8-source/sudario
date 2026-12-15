@@ -36,8 +36,8 @@ jobs:
 
       - name: Check HTML files
         run: |
-          html-validator --file=./src/index.html --verbose
+          html-validator --file=./index.html --verbose
 
       - name: Check CSS files
         run: |
-          stylelint "./src/**/*.css" --config .stylelintrc.json
+          stylelint "./*.css" --config .stylelintrc.json
