@@ -40,9 +40,13 @@ nav {
     list-style: none;
 }
 
+.contact-icons a {
+    padding-right: 20px;
+}
+
 .nav-links li a {
     color: #000;
-    font-family: "Manrope", sans-serif;
+    font-family: Manrope, sans-serif;
     font-size: 18px;
     font-style: normal;
     font-weight: 500;
@@ -75,7 +79,7 @@ nav {
 .highlight {
     padding-right: 200px;
     color: #b27e70;
-    font-family: "Quicksand", sans-serif;
+    font-family: Quicksand, sans-serif;
     font-size: 30px;
     font-optical-sizing: auto;
     font-style: normal;
@@ -87,10 +91,6 @@ nav {
     gap: 20px;
     align-items: center;
     justify-content: center;
-}
-
-.contact-icons a {
-    padding-right: 20px;
 }
 
 .contact-icons img {
@@ -113,7 +113,7 @@ nav {
 }
 
 .context p {
-    font-family: "Manrope", sans-serif;
+    font-family: Manrope, sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
     font-weight: 400;
@@ -121,7 +121,7 @@ nav {
 
 .context span {
     color: #b27e70;
-    font-family: "Quicksand", sans-serif;
+    font-family: Quicksand, sans-serif;
     font-size: 20px;
     font-optical-sizing: auto;
     font-style: normal;
@@ -232,7 +232,7 @@ form textarea {
     object-fit: cover;
 }
 
-@media (max-width: 1024px) {
+@media (width <= 1024px) {
     .container {
         width: 100%;
         height: auto;
@@ -263,10 +263,6 @@ form textarea {
         gap: 12px 24px;
     }
 
-    .nav-links li a {
-        font-size: clamp(14px, 2.5vw, 18px);
-    }
-
     .home {
         height: auto;
         padding: 32px 0;
@@ -290,6 +286,10 @@ form textarea {
 
     .contact-icons a {
         padding-right: 0;
+    }
+
+    .nav-links li a {
+        font-size: clamp(14px, 2.5vw, 18px);
     }
 
     .about {
@@ -354,7 +354,7 @@ form textarea {
     }
 }
 
-@media (max-width: 768px) {
+@media (width <= 768px) {
     nav {
         width: 100%;
         height: auto;
@@ -390,7 +390,7 @@ form textarea {
     }
 }
 
-@media (max-width: 480px) {
+@media (width <= 480px) {
     .container {
         padding: 16px 14px 0;
     }
