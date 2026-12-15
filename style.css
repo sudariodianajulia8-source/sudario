@@ -2,7 +2,7 @@ body{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-   background-color: #FFFDF8;
+    background-color: #fffdf8;
 }
 .container{
     display: flex;
@@ -21,9 +21,9 @@ body{
 }
 
 nav{
-    background-color: #FFFDF8;
+    background-color: #fffdf8;
     width: 50%;
-    height: 50px;
+    height: 100vh;
 }
 .nav-toggle{
     display: none;
@@ -42,15 +42,14 @@ nav{
     font-weight: 500;
     font-family: "Manrope", sans-serif;
     font-optical-sizing: auto;
-    font-weight: weight;
     font-style: normal;
 }
 .home{
-    display: block;
+    display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: calc(100vh - 50px);
     margin: 0;
     padding-top: 50px;
 }
@@ -61,14 +60,13 @@ nav{
     text-align: justify;
     font-family: "Playfair Display", serif;
     font-optical-sizing: auto;
-    font-weight: weight;
     font-style: normal;
     margin-bottom: 150px;
     margin-left: 100px;
 
 }
 .highlight{
-    color: #B27E70;
+    color: #b27e70;
     font-family: "Quicksand", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
@@ -93,16 +91,15 @@ nav{
 .context{
     width: 50%;
     text-align: justify;
-    
 }
 .context p{
     font-family: "Manrope", sans-serif;
     font-optical-sizing: auto;
-    font-weight: weight;
+    font-weight: 400;
     font-style: normal;
 }
 .context span{
-    color: #B27E70;
+    color: #b27e70;
     font-family: "Quicksand", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
@@ -121,7 +118,7 @@ nav{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    height: 100vh;  
+    height: 100vh;
     margin-top: 50px;
     padding-top: 50px;
     gap: 50px;
@@ -131,9 +128,9 @@ nav{
     text-align: center;
     font-family: "Playfair Display", serif;
     font-optical-sizing: auto;
-    font-weight: weight;
+    font-weight: 700;
     font-style: normal;
-    margin:0;
+    margin: 0;
 }
 .gallery-contain{
     display: flex;
@@ -164,7 +161,7 @@ nav{
 }
 .contact{
     display: flex;
-    flex-direction: column; 
+    flex-direction: column;
     align-items: center;
     height: 100vh;
     margin: 0;
@@ -172,7 +169,7 @@ nav{
     gap: 40px;
 }
 form{
-    background-color: #FFFDF8;
+    background-color: #fffdf8;
     padding-right: 20px;
 }
 
@@ -182,18 +179,17 @@ form input, form textarea{
     margin-bottom: 10px;
     border-radius: 5px;
     outline: none;
-    
 }
 .submit-button{
-    background-color: #B27E70;
-    color: #FFFDF8;
+    background-color: #b27e70;
+    color: #fffdf8;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 .submit-button:hover{
-    background-color: #A36B5C;
+    background-color: #a36b5c;
 }
 .contact-icons{
     display: flex;
@@ -405,7 +401,7 @@ form input, form textarea{
     .nav-links li a{
         display: block;
         padding: 12px 8px;
-        border: 1px solid #B27E70;
+        border: 1px solid #b27e70;
         border-radius: 6px;
         font-size: clamp(14px, 4vw, 16px);
         white-space: nowrap;
